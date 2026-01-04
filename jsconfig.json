@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+        "baseUrl": ".",
+        "paths": {
+            "@/*": [
+                "src/*"
+            ]
+        }
+    },
+    "include": [
+        "src"
+, "frontend/src/components/ui/sonner.jsx", "frontend/src/components/ui/carousel.jsx", "frontend/src/components/ui/badge.jsx", "frontend/src/components/ui/table.jsx", "frontend/src/components/ui/dialog.jsx"    ]
+}
